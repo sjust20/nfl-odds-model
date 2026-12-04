@@ -18400,7 +18400,7 @@
    "date": "2026-12-06",
    "home": "NE",
    "away": "BUF",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": -8.5,
    "total": 44.5,
    "bookLine": -9,
@@ -18526,7 +18526,7 @@
    "date": "2026-12-06",
    "home": "MIN",
    "away": "CAR",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": 7,
    "total": 44.5,
    "bookLine": 7,
@@ -18652,11 +18652,11 @@
    "date": "2026-12-06",
    "home": "CLE",
    "away": "CIN",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": -7,
-   "total": 42.5,
+   "total": 40.5,
    "bookLine": -7,
-   "bookTotal": 42.5,
+   "bookTotal": 41,
    "market": {
     "line": -9.485329514413412,
     "total": 43.935497770493626
@@ -18778,11 +18778,11 @@
    "date": "2026-12-06",
    "home": "ATL",
    "away": "DET",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
-   "line": -4.5,
-   "total": 54.5,
-   "bookLine": -5,
-   "bookTotal": 55,
+   "loggedAt": "2026-12-04T23:15:14.554Z",
+   "line": -6.5,
+   "total": 53.5,
+   "bookLine": -6.5,
+   "bookTotal": 53.5,
    "market": {
     "line": -4.931892821902157,
     "total": 52.73610944506429
@@ -18904,7 +18904,7 @@
    "date": "2026-12-06",
    "home": "NO",
    "away": "GB",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": -5.5,
    "total": 43.5,
    "bookLine": -6,
@@ -19030,11 +19030,11 @@
    "date": "2026-12-06",
    "home": "PIT",
    "away": "HOU",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
-   "line": -1.5,
+   "loggedAt": "2026-12-04T23:15:14.554Z",
+   "line": -2.5,
    "total": 37.5,
-   "bookLine": -2.5,
-   "bookTotal": 38,
+   "bookLine": -2,
+   "bookTotal": 37,
    "market": {
     "line": -1.6331074504632108,
     "total": 41.71654949184829
@@ -19156,11 +19156,11 @@
    "date": "2026-12-06",
    "home": "CHI",
    "away": "JAX",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": 3,
-   "total": 44.5,
+   "total": 43.5,
    "bookLine": 3,
-   "bookTotal": 44.5,
+   "bookTotal": 44,
    "market": {
     "line": -0.9471807740167996,
     "total": 50.51685910527628
@@ -19282,11 +19282,11 @@
    "date": "2026-12-06",
    "home": "TB",
    "away": "LAC",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": 6,
    "total": 41.5,
    "bookLine": 6,
-   "bookTotal": 41,
+   "bookTotal": 41.5,
    "market": {
     "line": 6.226128186195343,
     "total": 40.57919972483408
@@ -19408,10 +19408,10 @@
    "date": "2026-12-06",
    "home": "DEN",
    "away": "MIA",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": 16.5,
    "total": 36.5,
-   "bookLine": 16.5,
+   "bookLine": 17,
    "bookTotal": 36,
    "market": {
     "line": 12.32011280164145,
@@ -19534,20 +19534,20 @@
    "date": "2026-12-06",
    "home": "ARI",
    "away": "PHI",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": -4.5,
    "total": 38.5,
    "bookLine": -4.5,
    "bookTotal": 38,
    "market": {
-    "line": -4.272714265266279,
+    "line": -2.9438673113634732,
     "total": 39.504751420130766
    },
    "pbp": {
-    "line": -3.732814810292121,
+    "line": -2.3375255086941746,
     "total": 39.504751420130766
    },
-   "qbAdj": -2.5644209318203166,
+   "qbAdj": -0.7926249932832428,
    "components": {
     "passOff": -0.03708731518333319,
     "passDef": -3.8993639678706784,
@@ -19563,8 +19563,8 @@
    "minGames": 12,
    "qb": {
     "home": {
-     "id": "00-0041561",
-     "name": "Carson Beck",
+     "id": "00-0039577",
+     "name": "Kedon Slovis",
      "source": "listed",
      "prev": "Josh Johnson",
      "changed": true
@@ -19579,9 +19579,9 @@
    },
    "qbCheck": {
     "home": {
-     "listed": "Carson Beck",
+     "listed": "Kedon Slovis",
      "espn": "Carson Beck",
-     "agree": true
+     "agree": false
     },
     "away": {
      "listed": "Joe Milton III",
@@ -19660,11 +19660,11 @@
    "date": "2026-12-06",
    "home": "NYG",
    "away": "SF",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
-   "line": -6.5,
+   "loggedAt": "2026-12-04T23:15:14.554Z",
+   "line": -7,
    "total": 46.5,
-   "bookLine": -6.5,
-   "bookTotal": 46,
+   "bookLine": -7,
+   "bookTotal": 46.5,
    "market": {
     "line": -6.622704000618233,
     "total": 48.450731701808685
@@ -19786,7 +19786,7 @@
    "date": "2026-12-06",
    "home": "TEN",
    "away": "WAS",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": -3.5,
    "total": 43.5,
    "bookLine": -3.5,
@@ -19912,7 +19912,7 @@
    "date": "2026-12-07",
    "home": "SEA",
    "away": "DAL",
-   "loggedAt": "2026-12-04T13:52:49.214Z",
+   "loggedAt": "2026-12-04T23:15:14.554Z",
    "line": 6.5,
    "total": 51.5,
    "bookLine": 6.5,
