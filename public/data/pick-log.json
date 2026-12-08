@@ -20030,6 +20030,1896 @@
      }
     }
    }
+  },
+  {
+   "id": "2026_14_MIN_NE",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-10",
+   "home": "NE",
+   "away": "MIN",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -5.5,
+   "total": 39.5,
+   "bookLine": -5.5,
+   "bookTotal": 39.5,
+   "market": {
+    "line": -1.701200264310499,
+    "total": 40.5081265264659
+   },
+   "pbp": {
+    "line": -0.7987890007721843,
+    "total": 40.5081265264659
+   },
+   "qbAdj": -2.607075272540306,
+   "components": {
+    "passOff": 4.6995480331415465,
+    "passDef": -3.9921821924562155,
+    "rushOff": 0.3030510836472466,
+    "rushDef": 0.4504038147903907
+   },
+   "reliability": 38,
+   "totalReliability": 20,
+   "coverRanks": [
+    18,
+    20
+   ],
+   "minGames": 33,
+   "qb": {
+    "home": {
+     "id": "00-0038476",
+     "name": "Tommy DeVito",
+     "source": "listed",
+     "prev": "Tommy DeVito",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0029604",
+     "name": "Kirk Cousins",
+     "source": "listed",
+     "prev": "Kirk Cousins",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Tommy DeVito",
+     "espn": "Tommy DeVito",
+     "agree": true
+    },
+    "away": {
+     "listed": "Kirk Cousins",
+     "espn": "Kirk Cousins",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_MIN_NE",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-10",
+    "home": "NE",
+    "away": "MIN",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -5.5,
+    "total": 39.5,
+    "bookLine": -5.5,
+    "bookTotal": 39.5,
+    "market": {
+     "line": -1.701200264310499,
+     "total": 40.5081265264659
+    },
+    "pbp": {
+     "line": -0.7987890007721843,
+     "total": 40.5081265264659
+    },
+    "qbAdj": -2.607075272540306,
+    "components": {
+     "passOff": 4.6995480331415465,
+     "passDef": -3.9921821924562155,
+     "rushOff": 0.3030510836472466,
+     "rushDef": 0.4504038147903907
+    },
+    "reliability": 38,
+    "totalReliability": 20,
+    "coverRanks": [
+     18,
+     20
+    ],
+    "minGames": 33,
+    "qb": {
+     "home": {
+      "id": "00-0038476",
+      "name": "Tommy DeVito",
+      "source": "listed",
+      "prev": "Tommy DeVito",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0029604",
+      "name": "Kirk Cousins",
+      "source": "listed",
+      "prev": "Kirk Cousins",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Tommy DeVito",
+      "espn": "Tommy DeVito",
+      "agree": true
+     },
+     "away": {
+      "listed": "Kirk Cousins",
+      "espn": "Kirk Cousins",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_ATL_CLE",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "CLE",
+   "away": "ATL",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 4.5,
+   "total": 36.5,
+   "bookLine": 4.5,
+   "bookTotal": 36.5,
+   "market": {
+    "line": 0.9071898766935902,
+    "total": 39.31494566088115
+   },
+   "pbp": {
+    "line": 0.05549942847688727,
+    "total": 39.31494566088115
+   },
+   "qbAdj": -1.7457347032738602,
+   "components": {
+    "passOff": 2.327260352228706,
+    "passDef": 2.7436954305206913,
+    "rushOff": -2.0840652855657513,
+    "rushDef": -0.03503204047318165
+   },
+   "reliability": 41,
+   "totalReliability": 14,
+   "coverRanks": [
+    9,
+    32
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0040668",
+     "name": "Shedeur Sanders",
+     "source": "listed",
+     "prev": "Shedeur Sanders",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039917",
+     "name": "Michael Penix Jr.",
+     "source": "listed",
+     "prev": "Michael Penix Jr.",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Shedeur Sanders",
+     "espn": "Shedeur Sanders",
+     "agree": true
+    },
+    "away": {
+     "listed": "Michael Penix Jr.",
+     "espn": "Michael Penix Jr.",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_ATL_CLE",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "CLE",
+    "away": "ATL",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 4.5,
+    "total": 36.5,
+    "bookLine": 4.5,
+    "bookTotal": 36.5,
+    "market": {
+     "line": 0.9071898766935902,
+     "total": 39.31494566088115
+    },
+    "pbp": {
+     "line": 0.05549942847688727,
+     "total": 39.31494566088115
+    },
+    "qbAdj": -1.7457347032738602,
+    "components": {
+     "passOff": 2.327260352228706,
+     "passDef": 2.7436954305206913,
+     "rushOff": -2.0840652855657513,
+     "rushDef": -0.03503204047318165
+    },
+    "reliability": 41,
+    "totalReliability": 14,
+    "coverRanks": [
+     9,
+     32
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0040668",
+      "name": "Shedeur Sanders",
+      "source": "listed",
+      "prev": "Shedeur Sanders",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039917",
+      "name": "Michael Penix Jr.",
+      "source": "listed",
+      "prev": "Michael Penix Jr.",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Shedeur Sanders",
+      "espn": "Shedeur Sanders",
+      "agree": true
+     },
+     "away": {
+      "listed": "Michael Penix Jr.",
+      "espn": "Michael Penix Jr.",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_BUF_GB",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "GB",
+   "away": "BUF",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -2.5,
+   "total": 49.5,
+   "bookLine": -2.5,
+   "bookTotal": 49.5,
+   "market": {
+    "line": -3.068053366142401,
+    "total": 47.921037381201266
+   },
+   "pbp": {
+    "line": -4.140584393396017,
+    "total": 47.921037381201266
+   },
+   "qbAdj": 0.006306388017688,
+   "components": {
+    "passOff": 0.20988234231761543,
+    "passDef": -0.7023370330412242,
+    "rushOff": -3.9199809759634934,
+    "rushDef": 0.09501966323644753
+   },
+   "reliability": 17,
+   "totalReliability": 44,
+   "coverRanks": [
+    14,
+    3
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0036264",
+     "name": "Jordan Love",
+     "source": "listed",
+     "prev": "Jordan Love",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0034857",
+     "name": "Josh Allen",
+     "source": "listed",
+     "prev": "Josh Allen",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Jordan Love",
+     "espn": "Jordan Love",
+     "agree": true
+    },
+    "away": {
+     "listed": "Josh Allen",
+     "espn": "Josh Allen",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_BUF_GB",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "GB",
+    "away": "BUF",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -2.5,
+    "total": 49.5,
+    "bookLine": -2.5,
+    "bookTotal": 49.5,
+    "market": {
+     "line": -3.068053366142401,
+     "total": 47.921037381201266
+    },
+    "pbp": {
+     "line": -4.140584393396017,
+     "total": 47.921037381201266
+    },
+    "qbAdj": 0.006306388017688,
+    "components": {
+     "passOff": 0.20988234231761543,
+     "passDef": -0.7023370330412242,
+     "rushOff": -3.9199809759634934,
+     "rushDef": 0.09501966323644753
+    },
+    "reliability": 17,
+    "totalReliability": 44,
+    "coverRanks": [
+     14,
+     3
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0036264",
+      "name": "Jordan Love",
+      "source": "listed",
+      "prev": "Jordan Love",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0034857",
+      "name": "Josh Allen",
+      "source": "listed",
+      "prev": "Josh Allen",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Jordan Love",
+      "espn": "Jordan Love",
+      "agree": true
+     },
+     "away": {
+      "listed": "Josh Allen",
+      "espn": "Josh Allen",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_CHI_MIA",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "MIA",
+   "away": "CHI",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -16.5,
+   "total": 43.5,
+   "bookLine": -17,
+   "bookTotal": 43,
+   "market": {
+    "line": -13.23972461605811,
+    "total": 43.490093758330374
+   },
+   "pbp": {
+    "line": -13.863842402658674,
+    "total": 43.490093758330374
+   },
+   "qbAdj": -0.7383256280035291,
+   "components": {
+    "passOff": -5.46393860187045,
+    "passDef": -5.707118438707987,
+    "rushOff": -1.6499126071126309,
+    "rushDef": 0.7237462985329015
+   },
+   "reliability": 14,
+   "totalReliability": 37,
+   "coverRanks": [
+    1,
+    13
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0040014",
+     "name": "Kyle McCord",
+     "source": "listed",
+     "prev": "Kyle McCord",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039918",
+     "name": "Caleb Williams",
+     "source": "listed",
+     "prev": "Caleb Williams",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Kyle McCord",
+     "espn": "Kyle McCord",
+     "agree": true
+    },
+    "away": {
+     "listed": "Caleb Williams",
+     "espn": "Caleb Williams",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_CHI_MIA",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "MIA",
+    "away": "CHI",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -16.5,
+    "total": 43.5,
+    "bookLine": -17,
+    "bookTotal": 43,
+    "market": {
+     "line": -13.23972461605811,
+     "total": 43.490093758330374
+    },
+    "pbp": {
+     "line": -13.863842402658674,
+     "total": 43.490093758330374
+    },
+    "qbAdj": -0.7383256280035291,
+    "components": {
+     "passOff": -5.46393860187045,
+     "passDef": -5.707118438707987,
+     "rushOff": -1.6499126071126309,
+     "rushDef": 0.7237462985329015
+    },
+    "reliability": 14,
+    "totalReliability": 37,
+    "coverRanks": [
+     1,
+     13
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0040014",
+      "name": "Kyle McCord",
+      "source": "listed",
+      "prev": "Kyle McCord",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039918",
+      "name": "Caleb Williams",
+      "source": "listed",
+      "prev": "Caleb Williams",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Kyle McCord",
+      "espn": "Kyle McCord",
+      "agree": true
+     },
+     "away": {
+      "listed": "Caleb Williams",
+      "espn": "Caleb Williams",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_DEN_NYJ",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "NYJ",
+   "away": "DEN",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -3,
+   "total": 42.5,
+   "bookLine": -3,
+   "bookTotal": 42.5,
+   "market": {
+    "line": -6.776132348000346,
+    "total": 44.249521301265744
+   },
+   "pbp": {
+    "line": -6.916369013236763,
+    "total": 44.249521301265744
+   },
+   "qbAdj": 0.008037845791724878,
+   "components": {
+    "passOff": -0.8920039424296499,
+    "passDef": -4.464911162036272,
+    "rushOff": -0.34541188311276033,
+    "rushDef": -1.464362751799258
+   },
+   "reliability": 27,
+   "totalReliability": 45,
+   "coverRanks": [
+    5,
+    22
+   ],
+   "minGames": 29,
+   "qb": {
+    "home": {
+     "id": "00-0030565",
+     "name": "Geno Smith",
+     "source": "listed",
+     "prev": "Geno Smith",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039732",
+     "name": "Bo Nix",
+     "source": "listed",
+     "prev": "Bo Nix",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Geno Smith",
+     "espn": "Geno Smith",
+     "agree": true
+    },
+    "away": {
+     "listed": "Bo Nix",
+     "espn": "Bo Nix",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_DEN_NYJ",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "NYJ",
+    "away": "DEN",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -3,
+    "total": 42.5,
+    "bookLine": -3,
+    "bookTotal": 42.5,
+    "market": {
+     "line": -6.776132348000346,
+     "total": 44.249521301265744
+    },
+    "pbp": {
+     "line": -6.916369013236763,
+     "total": 44.249521301265744
+    },
+    "qbAdj": 0.008037845791724878,
+    "components": {
+     "passOff": -0.8920039424296499,
+     "passDef": -4.464911162036272,
+     "rushOff": -0.34541188311276033,
+     "rushDef": -1.464362751799258
+    },
+    "reliability": 27,
+    "totalReliability": 45,
+    "coverRanks": [
+     5,
+     22
+    ],
+    "minGames": 29,
+    "qb": {
+     "home": {
+      "id": "00-0030565",
+      "name": "Geno Smith",
+      "source": "listed",
+      "prev": "Geno Smith",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039732",
+      "name": "Bo Nix",
+      "source": "listed",
+      "prev": "Bo Nix",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Geno Smith",
+      "espn": "Geno Smith",
+      "agree": true
+     },
+     "away": {
+      "listed": "Bo Nix",
+      "espn": "Bo Nix",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_HOU_WAS",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "WAS",
+   "away": "HOU",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -2.5,
+   "total": 44.5,
+   "bookLine": -2.5,
+   "bookTotal": 45,
+   "market": {
+    "line": -3.6556399929309236,
+    "total": 42.15887556601711
+   },
+   "pbp": {
+    "line": -3.7801186901882358,
+    "total": 42.15887556601711
+   },
+   "qbAdj": 0.012904358340872779,
+   "components": {
+    "passOff": -2.9558202986439883,
+    "passDef": -2.0136959776663,
+    "rushOff": 0.9309827917259283,
+    "rushDef": -0.5824890874487025
+   },
+   "reliability": 50,
+   "totalReliability": 25,
+   "coverRanks": [
+    29,
+    21
+   ],
+   "minGames": 49,
+   "qb": {
+    "home": {
+     "id": "00-0039910",
+     "name": "Jayden Daniels",
+     "source": "listed",
+     "prev": "Jayden Daniels",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039163",
+     "name": "C.J. Stroud",
+     "source": "listed",
+     "prev": "C.J. Stroud",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Jayden Daniels",
+     "espn": "Jayden Daniels",
+     "agree": true
+    },
+    "away": {
+     "listed": "C.J. Stroud",
+     "espn": "C.J. Stroud",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_HOU_WAS",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "WAS",
+    "away": "HOU",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -2.5,
+    "total": 44.5,
+    "bookLine": -2.5,
+    "bookTotal": 45,
+    "market": {
+     "line": -3.6556399929309236,
+     "total": 42.15887556601711
+    },
+    "pbp": {
+     "line": -3.7801186901882358,
+     "total": 42.15887556601711
+    },
+    "qbAdj": 0.012904358340872779,
+    "components": {
+     "passOff": -2.9558202986439883,
+     "passDef": -2.0136959776663,
+     "rushOff": 0.9309827917259283,
+     "rushDef": -0.5824890874487025
+    },
+    "reliability": 50,
+    "totalReliability": 25,
+    "coverRanks": [
+     29,
+     21
+    ],
+    "minGames": 49,
+    "qb": {
+     "home": {
+      "id": "00-0039910",
+      "name": "Jayden Daniels",
+      "source": "listed",
+      "prev": "Jayden Daniels",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039163",
+      "name": "C.J. Stroud",
+      "source": "listed",
+      "prev": "C.J. Stroud",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Jayden Daniels",
+      "espn": "Jayden Daniels",
+      "agree": true
+     },
+     "away": {
+      "listed": "C.J. Stroud",
+      "espn": "C.J. Stroud",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_IND_PHI",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "PHI",
+   "away": "IND",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 3,
+   "total": 41.5,
+   "bookLine": 3,
+   "bookTotal": 41,
+   "market": {
+    "line": 3.5395149173656555,
+    "total": 43.03806631400437
+   },
+   "pbp": {
+    "line": 3.4792565955633625,
+    "total": 43.03806631400437
+   },
+   "qbAdj": 0.37404380086287814,
+   "components": {
+    "passOff": 2.406427885679651,
+    "passDef": 0.2382841692406535,
+    "rushOff": -1.3604782071162318,
+    "rushDef": 0.5806225442163584
+   },
+   "reliability": 25,
+   "totalReliability": 40,
+   "coverRanks": [
+    19,
+    6
+   ],
+   "minGames": 63,
+   "qb": {
+    "home": {
+     "id": "00-0039398",
+     "name": "Joe Milton III",
+     "source": "listed",
+     "prev": "Joe Milton III",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039164",
+     "name": "Anthony Richardson",
+     "source": "listed",
+     "prev": "Anthony Richardson",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Joe Milton III",
+     "espn": "Joe Milton III",
+     "agree": true
+    },
+    "away": {
+     "listed": "Anthony Richardson",
+     "espn": "Anthony Richardson Sr.",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_IND_PHI",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "PHI",
+    "away": "IND",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 3,
+    "total": 41.5,
+    "bookLine": 3,
+    "bookTotal": 41,
+    "market": {
+     "line": 3.5395149173656555,
+     "total": 43.03806631400437
+    },
+    "pbp": {
+     "line": 3.4792565955633625,
+     "total": 43.03806631400437
+    },
+    "qbAdj": 0.37404380086287814,
+    "components": {
+     "passOff": 2.406427885679651,
+     "passDef": 0.2382841692406535,
+     "rushOff": -1.3604782071162318,
+     "rushDef": 0.5806225442163584
+    },
+    "reliability": 25,
+    "totalReliability": 40,
+    "coverRanks": [
+     19,
+     6
+    ],
+    "minGames": 63,
+    "qb": {
+     "home": {
+      "id": "00-0039398",
+      "name": "Joe Milton III",
+      "source": "listed",
+      "prev": "Joe Milton III",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039164",
+      "name": "Anthony Richardson",
+      "source": "listed",
+      "prev": "Anthony Richardson",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Joe Milton III",
+      "espn": "Joe Milton III",
+      "agree": true
+     },
+     "away": {
+      "listed": "Anthony Richardson",
+      "espn": "Anthony Richardson Sr.",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_KC_CIN",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "CIN",
+   "away": "KC",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": -3,
+   "total": 47.5,
+   "bookLine": -2.5,
+   "bookTotal": 47.5,
+   "market": {
+    "line": -0.8237184350603464,
+    "total": 46.234263349215624
+   },
+   "pbp": {
+    "line": -0.7775038732271282,
+    "total": 46.234263349215624
+   },
+   "qbAdj": -0.014972333174635699,
+   "components": {
+    "passOff": 0.5360280608912564,
+    "passDef": -4.137647855512955,
+    "rushOff": -1.2224424569384191,
+    "rushDef": -1.259597521937867
+   },
+   "reliability": 33,
+   "totalReliability": 39,
+   "coverRanks": [
+    23,
+    10
+   ],
+   "minGames": 135,
+   "qb": {
+    "home": {
+     "id": "00-0036442",
+     "name": "Joe Burrow",
+     "source": "listed",
+     "prev": "Joe Burrow",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0033873",
+     "name": "Patrick Mahomes",
+     "source": "listed",
+     "prev": "Patrick Mahomes",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Joe Burrow",
+     "espn": "Joe Burrow",
+     "agree": true
+    },
+    "away": {
+     "listed": "Patrick Mahomes",
+     "espn": "Patrick Mahomes",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_KC_CIN",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "CIN",
+    "away": "KC",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": -3,
+    "total": 47.5,
+    "bookLine": -2.5,
+    "bookTotal": 47.5,
+    "market": {
+     "line": -0.8237184350603464,
+     "total": 46.234263349215624
+    },
+    "pbp": {
+     "line": -0.7775038732271282,
+     "total": 46.234263349215624
+    },
+    "qbAdj": -0.014972333174635699,
+    "components": {
+     "passOff": 0.5360280608912564,
+     "passDef": -4.137647855512955,
+     "rushOff": -1.2224424569384191,
+     "rushDef": -1.259597521937867
+    },
+    "reliability": 33,
+    "totalReliability": 39,
+    "coverRanks": [
+     23,
+     10
+    ],
+    "minGames": 135,
+    "qb": {
+     "home": {
+      "id": "00-0036442",
+      "name": "Joe Burrow",
+      "source": "listed",
+      "prev": "Joe Burrow",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0033873",
+      "name": "Patrick Mahomes",
+      "source": "listed",
+      "prev": "Patrick Mahomes",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Joe Burrow",
+      "espn": "Joe Burrow",
+      "agree": true
+     },
+     "away": {
+      "listed": "Patrick Mahomes",
+      "espn": "Patrick Mahomes",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_LA_SF",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "SF",
+   "away": "LA",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 6,
+   "total": 46.5,
+   "bookLine": 6.5,
+   "bookTotal": 46.5,
+   "market": {
+    "line": 3.615381076131433,
+    "total": 48.369482550335995
+   },
+   "pbp": {
+    "line": 4.18905686496146,
+    "total": 48.369482550335995
+   },
+   "qbAdj": 1.4622578265089008,
+   "components": {
+    "passOff": 4.953513547553317,
+    "passDef": -2.7435429705872076,
+    "rushOff": -0.4901069695357281,
+    "rushDef": -1.2115472934396123
+   },
+   "reliability": 49,
+   "totalReliability": 52,
+   "coverRanks": [
+    25,
+    24
+   ],
+   "minGames": 175,
+   "qb": {
+    "home": {
+     "id": "00-0037834",
+     "name": "Brock Purdy",
+     "source": "listed",
+     "prev": "Brock Purdy",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0026498",
+     "name": "Matthew Stafford",
+     "source": "listed",
+     "prev": "Matthew Stafford",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Brock Purdy",
+     "espn": "Brock Purdy",
+     "agree": true
+    },
+    "away": {
+     "listed": "Matthew Stafford",
+     "espn": "Matthew Stafford",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_LA_SF",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "SF",
+    "away": "LA",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 6,
+    "total": 46.5,
+    "bookLine": 6.5,
+    "bookTotal": 46.5,
+    "market": {
+     "line": 3.615381076131433,
+     "total": 48.369482550335995
+    },
+    "pbp": {
+     "line": 4.18905686496146,
+     "total": 48.369482550335995
+    },
+    "qbAdj": 1.4622578265089008,
+    "components": {
+     "passOff": 4.953513547553317,
+     "passDef": -2.7435429705872076,
+     "rushOff": -0.4901069695357281,
+     "rushDef": -1.2115472934396123
+    },
+    "reliability": 49,
+    "totalReliability": 52,
+    "coverRanks": [
+     25,
+     24
+    ],
+    "minGames": 175,
+    "qb": {
+     "home": {
+      "id": "00-0037834",
+      "name": "Brock Purdy",
+      "source": "listed",
+      "prev": "Brock Purdy",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0026498",
+      "name": "Matthew Stafford",
+      "source": "listed",
+      "prev": "Matthew Stafford",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Brock Purdy",
+      "espn": "Brock Purdy",
+      "agree": true
+     },
+     "away": {
+      "listed": "Matthew Stafford",
+      "espn": "Matthew Stafford",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_LAC_LV",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "LV",
+   "away": "LAC",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 3.5,
+   "total": 43.5,
+   "bookLine": 3.5,
+   "bookTotal": 44,
+   "market": {
+    "line": 1.4628988244033034,
+    "total": 45.374689118352784
+   },
+   "pbp": {
+    "line": 1.763660656279134,
+    "total": 45.374689118352784
+   },
+   "qbAdj": -1.443035724916229,
+   "components": {
+    "passOff": 4.2954760489106985,
+    "passDef": -1.768370910752384,
+    "rushOff": -0.9153777899222747,
+    "rushDef": -0.20302605211035077
+   },
+   "reliability": 39,
+   "totalReliability": 7,
+   "coverRanks": [
+    12,
+    27
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0041562",
+     "name": "Fernando Mendoza",
+     "source": "listed",
+     "prev": "Fernando Mendoza",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0036355",
+     "name": "Justin Herbert",
+     "source": "listed",
+     "prev": "Justin Herbert",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Fernando Mendoza",
+     "espn": "Fernando Mendoza",
+     "agree": true
+    },
+    "away": {
+     "listed": "Justin Herbert",
+     "espn": "Justin Herbert",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_LAC_LV",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "LV",
+    "away": "LAC",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 3.5,
+    "total": 43.5,
+    "bookLine": 3.5,
+    "bookTotal": 44,
+    "market": {
+     "line": 1.4628988244033034,
+     "total": 45.374689118352784
+    },
+    "pbp": {
+     "line": 1.763660656279134,
+     "total": 45.374689118352784
+    },
+    "qbAdj": -1.443035724916229,
+    "components": {
+     "passOff": 4.2954760489106985,
+     "passDef": -1.768370910752384,
+     "rushOff": -0.9153777899222747,
+     "rushDef": -0.20302605211035077
+    },
+    "reliability": 39,
+    "totalReliability": 7,
+    "coverRanks": [
+     12,
+     27
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0041562",
+      "name": "Fernando Mendoza",
+      "source": "listed",
+      "prev": "Fernando Mendoza",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0036355",
+      "name": "Justin Herbert",
+      "source": "listed",
+      "prev": "Justin Herbert",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Fernando Mendoza",
+      "espn": "Fernando Mendoza",
+      "agree": true
+     },
+     "away": {
+      "listed": "Justin Herbert",
+      "espn": "Justin Herbert",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_NO_CAR",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "CAR",
+   "away": "NO",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 5.5,
+   "total": 45.5,
+   "bookLine": 5.5,
+   "bookTotal": 45.5,
+   "market": {
+    "line": 5.835311793672505,
+    "total": 47.42904674279332
+   },
+   "pbp": {
+    "line": 6.878369884532253,
+    "total": 47.42904674279332
+   },
+   "qbAdj": 2.397524708902695,
+   "components": {
+    "passOff": 2.197871447729633,
+    "passDef": -0.8938387117856261,
+    "rushOff": 3.4489318823675723,
+    "rushDef": -1.4343267248035017
+   },
+   "reliability": 38,
+   "totalReliability": 29,
+   "coverRanks": [
+    31,
+    7
+   ],
+   "minGames": 29,
+   "qb": {
+    "home": {
+     "id": "00-0039150",
+     "name": "Bryce Young",
+     "source": "listed",
+     "prev": "Bryce Young",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039376",
+     "name": "Spencer Rattler",
+     "source": "listed",
+     "prev": "Spencer Rattler",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Bryce Young",
+     "espn": "Bryce Young",
+     "agree": true
+    },
+    "away": {
+     "listed": "Spencer Rattler",
+     "espn": "Tyler Shough",
+     "agree": false
+    }
+   },
+   "first": {
+    "id": "2026_14_NO_CAR",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "CAR",
+    "away": "NO",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 5.5,
+    "total": 45.5,
+    "bookLine": 5.5,
+    "bookTotal": 45.5,
+    "market": {
+     "line": 5.835311793672505,
+     "total": 47.42904674279332
+    },
+    "pbp": {
+     "line": 6.878369884532253,
+     "total": 47.42904674279332
+    },
+    "qbAdj": 2.397524708902695,
+    "components": {
+     "passOff": 2.197871447729633,
+     "passDef": -0.8938387117856261,
+     "rushOff": 3.4489318823675723,
+     "rushDef": -1.4343267248035017
+    },
+    "reliability": 38,
+    "totalReliability": 29,
+    "coverRanks": [
+     31,
+     7
+    ],
+    "minGames": 29,
+    "qb": {
+     "home": {
+      "id": "00-0039150",
+      "name": "Bryce Young",
+      "source": "listed",
+      "prev": "Bryce Young",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039376",
+      "name": "Spencer Rattler",
+      "source": "listed",
+      "prev": "Spencer Rattler",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Bryce Young",
+      "espn": "Bryce Young",
+      "agree": true
+     },
+     "away": {
+      "listed": "Spencer Rattler",
+      "espn": "Tyler Shough",
+      "agree": false
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_NYG_SEA",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "SEA",
+   "away": "NYG",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 7.5,
+   "total": 40.5,
+   "bookLine": 6.75,
+   "bookTotal": 40.5,
+   "market": {
+    "line": 9.428280176638491,
+    "total": 39.14730446353991
+   },
+   "pbp": {
+    "line": 9.25157094589699,
+    "total": 39.14730446353991
+   },
+   "qbAdj": 0.3458633470091711,
+   "components": {
+    "passOff": 0.8459650970933911,
+    "passDef": 4.678315705956084,
+    "rushOff": -0.29447868492607066,
+    "rushDef": 1.8604297367505183
+   },
+   "reliability": 17,
+   "totalReliability": 39,
+   "coverRanks": [
+    15,
+    2
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0034869",
+     "name": "Sam Darnold",
+     "source": "listed",
+     "prev": "Sam Darnold",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0039923",
+     "name": "J.J. McCarthy",
+     "source": "listed",
+     "prev": "J.J. McCarthy",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Sam Darnold",
+     "espn": "Sam Darnold",
+     "agree": true
+    },
+    "away": {
+     "listed": "J.J. McCarthy",
+     "espn": "J.J. McCarthy",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_NYG_SEA",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "SEA",
+    "away": "NYG",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 7.5,
+    "total": 40.5,
+    "bookLine": 6.75,
+    "bookTotal": 40.5,
+    "market": {
+     "line": 9.428280176638491,
+     "total": 39.14730446353991
+    },
+    "pbp": {
+     "line": 9.25157094589699,
+     "total": 39.14730446353991
+    },
+    "qbAdj": 0.3458633470091711,
+    "components": {
+     "passOff": 0.8459650970933911,
+     "passDef": 4.678315705956084,
+     "rushOff": -0.29447868492607066,
+     "rushDef": 1.8604297367505183
+    },
+    "reliability": 17,
+    "totalReliability": 39,
+    "coverRanks": [
+     15,
+     2
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0034869",
+      "name": "Sam Darnold",
+      "source": "listed",
+      "prev": "Sam Darnold",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0039923",
+      "name": "J.J. McCarthy",
+      "source": "listed",
+      "prev": "J.J. McCarthy",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Sam Darnold",
+      "espn": "Sam Darnold",
+      "agree": true
+     },
+     "away": {
+      "listed": "J.J. McCarthy",
+      "espn": "J.J. McCarthy",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_TB_BAL",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "BAL",
+   "away": "TB",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 2.5,
+   "total": 43.5,
+   "bookLine": 2.5,
+   "bookTotal": 43,
+   "market": {
+    "line": -0.7000874314076365,
+    "total": 43.453809032253936
+   },
+   "pbp": {
+    "line": -0.33170331802758035,
+    "total": 43.453809032253936
+   },
+   "qbAdj": -0.41257715848766174,
+   "components": {
+    "passOff": 1.13417744032155,
+    "passDef": -2.5443804449308582,
+    "rushOff": 0.06365025072224537,
+    "rushDef": 0.3636704347832876
+   },
+   "reliability": 24,
+   "totalReliability": 20,
+   "coverRanks": [
+    8,
+    16
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0033119",
+     "name": "Jacoby Brissett",
+     "source": "listed",
+     "prev": "Jacoby Brissett",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0034855",
+     "name": "Baker Mayfield",
+     "source": "listed",
+     "prev": "Baker Mayfield",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Jacoby Brissett",
+     "espn": "Jacoby Brissett",
+     "agree": true
+    },
+    "away": {
+     "listed": "Baker Mayfield",
+     "espn": "Baker Mayfield",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_TB_BAL",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "BAL",
+    "away": "TB",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 2.5,
+    "total": 43.5,
+    "bookLine": 2.5,
+    "bookTotal": 43,
+    "market": {
+     "line": -0.7000874314076365,
+     "total": 43.453809032253936
+    },
+    "pbp": {
+     "line": -0.33170331802758035,
+     "total": 43.453809032253936
+    },
+    "qbAdj": -0.41257715848766174,
+    "components": {
+     "passOff": 1.13417744032155,
+     "passDef": -2.5443804449308582,
+     "rushOff": 0.06365025072224537,
+     "rushDef": 0.3636704347832876
+    },
+    "reliability": 24,
+    "totalReliability": 20,
+    "coverRanks": [
+     8,
+     16
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0033119",
+      "name": "Jacoby Brissett",
+      "source": "listed",
+      "prev": "Jacoby Brissett",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0034855",
+      "name": "Baker Mayfield",
+      "source": "listed",
+      "prev": "Baker Mayfield",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Jacoby Brissett",
+      "espn": "Jacoby Brissett",
+      "agree": true
+     },
+     "away": {
+      "listed": "Baker Mayfield",
+      "espn": "Baker Mayfield",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_TEN_DET",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-13",
+   "home": "DET",
+   "away": "TEN",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 8.5,
+   "total": 54.5,
+   "bookLine": 8.5,
+   "bookTotal": 55,
+   "market": {
+    "line": 12.134524419947361,
+    "total": 52.898768847499
+   },
+   "pbp": {
+    "line": 12.76857452417729,
+    "total": 52.898768847499
+   },
+   "qbAdj": 6.610295935627342e-8,
+   "components": {
+    "passOff": 5.907598517563945,
+    "passDef": 4.718435240458741,
+    "rushOff": 1.706040744777676,
+    "rushDef": 0.5519733500141242
+   },
+   "reliability": 32,
+   "totalReliability": 57,
+   "coverRanks": [
+    28,
+    4
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0033106",
+     "name": "Jared Goff",
+     "source": "listed",
+     "prev": "Jared Goff",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0040676",
+     "name": "Cam Ward",
+     "source": "listed",
+     "prev": "Cam Ward",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Jared Goff",
+     "espn": "Jared Goff",
+     "agree": true
+    },
+    "away": {
+     "listed": "Cam Ward",
+     "espn": "Cam Ward",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_TEN_DET",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-13",
+    "home": "DET",
+    "away": "TEN",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 8.5,
+    "total": 54.5,
+    "bookLine": 8.5,
+    "bookTotal": 55,
+    "market": {
+     "line": 12.134524419947361,
+     "total": 52.898768847499
+    },
+    "pbp": {
+     "line": 12.76857452417729,
+     "total": 52.898768847499
+    },
+    "qbAdj": 6.610295935627342e-8,
+    "components": {
+     "passOff": 5.907598517563945,
+     "passDef": 4.718435240458741,
+     "rushOff": 1.706040744777676,
+     "rushDef": 0.5519733500141242
+    },
+    "reliability": 32,
+    "totalReliability": 57,
+    "coverRanks": [
+     28,
+     4
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0033106",
+      "name": "Jared Goff",
+      "source": "listed",
+      "prev": "Jared Goff",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0040676",
+      "name": "Cam Ward",
+      "source": "listed",
+      "prev": "Cam Ward",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Jared Goff",
+      "espn": "Jared Goff",
+      "agree": true
+     },
+     "away": {
+      "listed": "Cam Ward",
+      "espn": "Cam Ward",
+      "agree": true
+     }
+    }
+   }
+  },
+  {
+   "id": "2026_14_PIT_JAX",
+   "season": 2026,
+   "week": 14,
+   "date": "2026-12-14",
+   "home": "JAX",
+   "away": "PIT",
+   "loggedAt": "2026-12-08T10:55:03.257Z",
+   "line": 6.5,
+   "total": 40.5,
+   "bookLine": 6.5,
+   "bookTotal": 41,
+   "market": {
+    "line": 5.0344326936791415,
+    "total": 39.606581575565755
+   },
+   "pbp": {
+    "line": 5.285618659544053,
+    "total": 39.606581575565755
+   },
+   "qbAdj": -0.06631447407351501,
+   "components": {
+    "passOff": 3.077440503317854,
+    "passDef": 1.1322777266616222,
+    "rushOff": -0.18842256254680007,
+    "rushDef": 0.9840765469082076
+   },
+   "reliability": 41,
+   "totalReliability": 16,
+   "coverRanks": [
+    30,
+    11
+   ],
+   "minGames": 12,
+   "qb": {
+    "home": {
+     "id": "00-0036971",
+     "name": "Trevor Lawrence",
+     "source": "listed",
+     "prev": "Trevor Lawrence",
+     "changed": false
+    },
+    "away": {
+     "id": "00-0034771",
+     "name": "Mason Rudolph",
+     "source": "listed",
+     "prev": "Mason Rudolph",
+     "changed": false
+    }
+   },
+   "qbCheck": {
+    "home": {
+     "listed": "Trevor Lawrence",
+     "espn": "Trevor Lawrence",
+     "agree": true
+    },
+    "away": {
+     "listed": "Mason Rudolph",
+     "espn": "Mason Rudolph",
+     "agree": true
+    }
+   },
+   "first": {
+    "id": "2026_14_PIT_JAX",
+    "season": 2026,
+    "week": 14,
+    "date": "2026-12-14",
+    "home": "JAX",
+    "away": "PIT",
+    "loggedAt": "2026-12-08T10:55:03.257Z",
+    "line": 6.5,
+    "total": 40.5,
+    "bookLine": 6.5,
+    "bookTotal": 41,
+    "market": {
+     "line": 5.0344326936791415,
+     "total": 39.606581575565755
+    },
+    "pbp": {
+     "line": 5.285618659544053,
+     "total": 39.606581575565755
+    },
+    "qbAdj": -0.06631447407351501,
+    "components": {
+     "passOff": 3.077440503317854,
+     "passDef": 1.1322777266616222,
+     "rushOff": -0.18842256254680007,
+     "rushDef": 0.9840765469082076
+    },
+    "reliability": 41,
+    "totalReliability": 16,
+    "coverRanks": [
+     30,
+     11
+    ],
+    "minGames": 12,
+    "qb": {
+     "home": {
+      "id": "00-0036971",
+      "name": "Trevor Lawrence",
+      "source": "listed",
+      "prev": "Trevor Lawrence",
+      "changed": false
+     },
+     "away": {
+      "id": "00-0034771",
+      "name": "Mason Rudolph",
+      "source": "listed",
+      "prev": "Mason Rudolph",
+      "changed": false
+     }
+    },
+    "qbCheck": {
+     "home": {
+      "listed": "Trevor Lawrence",
+      "espn": "Trevor Lawrence",
+      "agree": true
+     },
+     "away": {
+      "listed": "Mason Rudolph",
+      "espn": "Mason Rudolph",
+      "agree": true
+     }
+    }
+   }
   }
  ]
 }
