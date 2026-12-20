@@ -23062,20 +23062,20 @@
    "date": "2026-12-20",
    "home": "MIN",
    "away": "DET",
-   "loggedAt": "2026-12-20T20:03:52.144Z",
+   "loggedAt": "2026-12-20T23:33:22.360Z",
    "line": 3.5,
-   "total": 45.5,
+   "total": 46.5,
    "bookLine": 3.5,
    "bookTotal": 45.5,
    "market": {
-    "line": 1.3145152696071984,
+    "line": -0.6727100796344088,
     "total": 45.19041475550887
    },
    "pbp": {
-    "line": -0.6103153118691507,
+    "line": -2.6969019285728386,
     "total": 45.19041475550887
    },
-   "qbAdj": 0.09786727317083793,
+   "qbAdj": -2.5517665258179716,
    "components": {
     "passOff": -6.339449199351673,
     "passDef": 5.577049612934975,
@@ -23091,11 +23091,11 @@
    "minGames": 83,
    "qb": {
     "home": {
-     "id": "00-0029604",
-     "name": "Kirk Cousins",
+     "id": "00-0032950",
+     "name": "Carson Wentz",
      "source": "listed",
      "prev": "Kirk Cousins",
-     "changed": false
+     "changed": true
     },
     "away": {
      "id": "00-0033106",
@@ -23107,9 +23107,9 @@
    },
    "qbCheck": {
     "home": {
-     "listed": "Kirk Cousins",
+     "listed": "Carson Wentz",
      "espn": "Kirk Cousins",
-     "agree": true
+     "agree": false
     },
     "away": {
      "listed": "Jared Goff",
@@ -23818,7 +23818,7 @@
    "date": "2026-12-21",
    "home": "KC",
    "away": "NE",
-   "loggedAt": "2026-12-20T20:03:52.144Z",
+   "loggedAt": "2026-12-20T23:33:22.360Z",
    "line": 10.5,
    "total": 36.5,
    "bookLine": 10.5,
