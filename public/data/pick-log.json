@@ -23944,7 +23944,7 @@
    "date": "2026-12-24",
    "home": "PHI",
    "away": "HOU",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -7,
    "total": 36.5,
    "bookLine": -7,
@@ -24070,11 +24070,11 @@
    "date": "2026-12-25",
    "home": "DEN",
    "away": "BUF",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -3,
-   "total": 51.5,
+   "total": 52.5,
    "bookLine": -3,
-   "bookTotal": 52,
+   "bookTotal": 52.5,
    "market": {
     "line": -1.5126941997180674,
     "total": 50.00267358728455
@@ -24196,11 +24196,11 @@
    "date": "2026-12-25",
    "home": "CHI",
    "away": "GB",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 3.5,
-   "total": 49.5,
+   "total": 48.5,
    "bookLine": 3.5,
-   "bookTotal": 50,
+   "bookTotal": 48.5,
    "market": {
     "line": 4.223553960280611,
     "total": 50.22232398548854
@@ -24322,7 +24322,7 @@
    "date": "2026-12-25",
    "home": "SEA",
    "away": "LA",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 3.5,
    "total": 40.5,
    "bookLine": 3.5,
@@ -24448,7 +24448,7 @@
    "date": "2026-12-26",
    "home": "IND",
    "away": "CIN",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -7,
    "total": 53.5,
    "bookLine": -7,
@@ -24574,11 +24574,11 @@
    "date": "2026-12-26",
    "home": "MIN",
    "away": "WAS",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 7,
-   "total": 41.5,
+   "total": 42.5,
    "bookLine": 7,
-   "bookTotal": 41.5,
+   "bookTotal": 42.5,
    "market": {
     "line": 6.426195404711984,
     "total": 38.53227967816421
@@ -24700,7 +24700,7 @@
    "date": "2026-12-27",
    "home": "NO",
    "away": "ARI",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 6.5,
    "total": 44.5,
    "bookLine": 6,
@@ -24826,7 +24826,7 @@
    "date": "2026-12-27",
    "home": "PIT",
    "away": "CAR",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -3,
    "total": 42.5,
    "bookLine": -3,
@@ -24952,11 +24952,11 @@
    "date": "2026-12-27",
    "home": "BAL",
    "away": "CLE",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 3,
    "total": 40.5,
    "bookLine": 2.5,
-   "bookTotal": 40.5,
+   "bookTotal": 41,
    "market": {
     "line": 2.666670374568532,
     "total": 39.19568982853152
@@ -25078,11 +25078,11 @@
    "date": "2026-12-27",
    "home": "DAL",
    "away": "JAX",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -3.5,
-   "total": 53.5,
+   "total": 54.5,
    "bookLine": -4,
-   "bookTotal": 54,
+   "bookTotal": 54.5,
    "market": {
     "line": -5.092135238397062,
     "total": 52.85188035165277
@@ -25204,7 +25204,7 @@
    "date": "2026-12-27",
    "home": "MIA",
    "away": "LAC",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -4.5,
    "total": 41.5,
    "bookLine": -4,
@@ -25330,7 +25330,7 @@
    "date": "2026-12-27",
    "home": "NYJ",
    "away": "NE",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 1.5,
    "total": 40.5,
    "bookLine": 2,
@@ -25456,11 +25456,11 @@
    "date": "2026-12-27",
    "home": "KC",
    "away": "SF",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -3,
-   "total": 47.5,
+   "total": 46.5,
    "bookLine": -3,
-   "bookTotal": 48,
+   "bookTotal": 47,
    "market": {
     "line": -0.27970038898412597,
     "total": 46.581565719834465
@@ -25582,20 +25582,20 @@
    "date": "2026-12-27",
    "home": "ATL",
    "away": "TB",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": -3,
    "total": 42.5,
    "bookLine": -3,
    "bookTotal": 42.5,
    "market": {
-    "line": -1.1412335945412166,
+    "line": -1.3674274618428393,
     "total": 43.52961128732343
    },
    "pbp": {
-    "line": -0.9335423064666315,
+    "line": -1.1710458671333352,
     "total": 43.52961128732343
    },
-   "qbAdj": -0.17886324942492068,
+   "qbAdj": -0.48045507249375086,
    "components": {
     "passOff": -0.7434664010392211,
     "passDef": -2.826482834919799,
@@ -25611,11 +25611,11 @@
    "minGames": 14,
    "qb": {
     "home": {
-     "id": "00-0027973",
-     "name": "Andy Dalton",
+     "id": "00-0035710",
+     "name": "Daniel Jones",
      "source": "listed",
      "prev": "Andy Dalton",
-     "changed": false
+     "changed": true
     },
     "away": {
      "id": "00-0034855",
@@ -25627,8 +25627,8 @@
    },
    "qbCheck": {
     "home": {
-     "listed": "Andy Dalton",
-     "espn": "Andy Dalton",
+     "listed": "Daniel Jones",
+     "espn": "Daniel Jones",
      "agree": true
     },
     "away": {
@@ -25708,7 +25708,7 @@
    "date": "2026-12-27",
    "home": "LV",
    "away": "TEN",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
+   "loggedAt": "2026-12-22T19:18:39.214Z",
    "line": 2.5,
    "total": 51.5,
    "bookLine": 2.5,
@@ -25834,11 +25834,11 @@
    "date": "2026-12-28",
    "home": "DET",
    "away": "NYG",
-   "loggedAt": "2026-12-22T11:35:06.697Z",
-   "line": 6,
-   "total": 49.5,
-   "bookLine": 6,
-   "bookTotal": 49,
+   "loggedAt": "2026-12-22T19:18:39.214Z",
+   "line": 5.5,
+   "total": 50.5,
+   "bookLine": 5.5,
+   "bookTotal": 50,
    "market": {
     "line": 6.917107441598417,
     "total": 51.68172416478233
